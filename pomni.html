@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Скибиди Туалет</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #00b4db, #0083b0);
+            color: white;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: rgba(0, 0, 0, 0.3);
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        h1 {
+            color: #ffeb3b;
+        }
+
+        button {
+            background-color: #ff9800;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        button:hover {
+            background-color: #e68900;
+        }
+
+        #message {
+            margin-top: 20px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🚽 Скибиди Туалет 🚽</h1>
+
+    <h2>Скибиди Туалет деген не?</h2>
+
+    <p>
+        Скибиди Туалет — интернетте танымал болған анимациялық сериал.
+        Бұл сериалда ән айтатын бастар дәретханадан шығып,
+        Камерамендермен шайқасады.
+    </p>
+
+    <p>
+        Сериал әзілге, экшнге және ерекше кейіпкерлерге толы.
+        Ол балалар мен жасөспірімдер арасында кеңінен танымал.
+    </p>
+
+    <button onclick="showMessage()">
+        Батырманы бас!
+    </button>
+
+    <div id="message"></div>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("message").innerHTML =
+    "🎵 Скибиди доп доп иес иес! 🎵";
+}
+</script>
+
+</body>
+</html>
